@@ -1,0 +1,2 @@
+{'suite': 'initial', 'seed': 2026123001, 'instances': 160, 'h_min': 1, 'h_max': 4, 'mismatches': 0, 'max_lp_gap': 0.9, 'max_round_gap': 0, 'suboptimal': 0}
+{'suite': 'second', 'seed': 2026123002, 'instances': 300, 'h_min': 0, 'h_max': 5, 'mismatches': 0, 'max_lp_gap': 1.032967, 'max_round_gap': 1, 'suboptimal': 7}

@@ -1,0 +1,1 @@
+HULL FUZZ GREEN: small_ops=500000 (trees=16481, invariant checks=500000) large_ops=100000  rule firings: r1=1350867 r2=662012 r3=28866 r4=723476 leafA=982224 leafB=1317331  max avg bridge steps/recompute (large)=25  bigmag_ops=20000 (trees=990, refused updates=989)  time=12.6415s

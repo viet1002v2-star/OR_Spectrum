@@ -1,0 +1,22 @@
+toolchain: leanprover/lean4:v4.35.0
+Lean (version 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+info: CutoffDescent: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/8] Built CutoffDescent.Basic (1.0s)
+✔ [3/8] Built CutoffDescent.Descent (2.2s)
+✔ [4/8] Built CutoffDescent.Example (423ms)
+✔ [5/8] Built CutoffDescent.Steps (1.2s)
+✔ [6/8] Built CutoffDescent.KofT (884ms)
+✔ [7/8] Built CutoffDescent (216ms)
+Build completed successfully (8 jobs).
+
+real	0m4.781s
+user	0m6.615s
+sys	0m0.575s
+'CutoffDescent.Inst.descent_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffDescent.Inst.descent_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffDescent.Inst.descent_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffDescent.ex_run6' depends on axioms: [propext, Quot.sound]
+
+leanchecker --fresh CutoffDescent (kernel replay of Init and the development from an empty environment): exit 0

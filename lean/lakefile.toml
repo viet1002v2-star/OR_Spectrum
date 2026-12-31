@@ -1,0 +1,5 @@
+name = "CutoffDescent"
+defaultTargets = ["CutoffDescent"]
+
+[[lean_lib]]
+name = "CutoffDescent"

@@ -1,0 +1,7 @@
+VALIDATE finite_q          instances=10000 N=4..16 both_chains_nonempty=6156 mismatches=0
+VALIDATE complete_profile  instances=10000 N=4..16 both_chains_nonempty=6156 mismatches=0
+VALIDATE one_level_general instances=10000 N=4..16 max_dominance_width=6 mismatches=0
+VALIDATE lower_endpoint    checks=501655 violations=0
+VALIDATE sign_split_chains checks=20000 invalid=0
+VALIDATE envelope_pipeline checks=10000 mismatches=0
+VALIDATE one_level_sweep_reference instances=10000 mismatches=0

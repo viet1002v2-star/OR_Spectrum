@@ -1,0 +1,15 @@
+n,m,L,tau,P 4 4 14663516 180 21 time_max 1539669180 Cmax 27712008790
+zones [('create', 1), ('create', 2), ('create', 3), ('create', 4), ('positive', 1), ('neutral', 1), ('reverse', 1), ('neutral', 1), ('positive', 2), ('reverse', 2), ('positive', 3), ('reverse', 3), ('neutral', 4), ('positive', 4), ('neutral', 4), ('reverse', 4), ('terminate', 1), ('terminate', 2), ('terminate', 3), ('terminate', 4)]
+dual 180 expected 180
+K0 surplus at checkpoints [(5, -25), (6, -25), (7, 10), (8, 10), (9, -35), (10, 15), (11, -40), (12, 20), (13, 20), (14, -50), (15, -50), (16, 30), (17, 30), (18, 30), (19, 30), (20, 30)]
+candidate duals {Fraction(1, 1)}
+bps 565 max_C_vs_L 27712008790 27712008760
+K0 capacity diff min,max -50 4097070
+Boundary choices checked: 2016
+Rounded hinge cuts verified: 320
+Bit equalities derived: 320 components: 40
+Remaining assignments exhaustively tested: 16
+Feasible cardinality-180 assignments: 0
+Minimum max capacity violation over remaining assignments: 10
+EXACT INFEASIBLE at cardinality 180
+Exact witness checked: 179 OPT = 179

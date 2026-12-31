@@ -1,0 +1,16 @@
+result,count,check,status
+6.8,600,22324 subsets,passed
+7.8,2100,420 all-path checks (4896 paths),passed
+7.10,2500,optimal staircase,passed
+7.11 and 7.12,38843,schedule configurations,passed
+C.1,252,five-element subsets,passed
+8.2 yes,4,zero slack at all checkpoints,passed
+8.2 no,1,OPT=179,passed
+D.2 and D.4,9,k through 9 and encoding sizes through 32,passed
+D.5,750,GT and LCSP solution counts,passed
+D.6,48,88529 window checks,passed
+D.7,48,576 value vectors,passed
+D.8,48,12 negative instances,passed
+D.10,36,witnesses at all breakpoints,passed
+8.6,60,m=2,passed
+8.6,27,m=3,passed

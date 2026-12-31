@@ -1,0 +1,21 @@
+6.8 600 22324 subsets
+block span: 2100 instances, 420 all-path cases, 4896 paths, span distribution {1: 1126, 2: 687, 3: 246, 4: 41}
+7.8 2100 420 all-path checks (4896 paths)
+7.10 2500 optimal staircase
+7.11 and 7.12 38843 schedule configurations
+C.1 252 five-element subsets
+8.2 yes 4 zero slack at all checkpoints
+Running python U_K4_integer_elimination.py
+8.2 no 1 OPT=179
+layout: k=1..9, encoding: n=1..32
+GT vs LCSP: 750 {(1, True): 250, (2, False): 231, (2, True): 269}
+D.2 and D.4 9 k through 9 and encoding sizes through 32
+D.5 750 GT and LCSP solution counts
+Running python validate_c.py
+D.6 48 88529 window checks
+D.7 48 576 value vectors
+D.8 48 12 negative instances
+D.10 36 witnesses at all breakpoints
+Running weighted 
+8.6 60 m=2
+8.6 27 m=3

@@ -1,0 +1,43 @@
+hull_audit diff_ops=1000000 maxH=20 stair_Ns=1000,10000,100000,300000,1000000 stair_inst=3 seed=20261018 compiler=14.2.0
+G1-G3 GREEN: ops=1000000 trees=8558 oracle_node_checks=190284135 (bridges touching >=3 points=28717502) leaf_frame_checks=191292693 build_checks=8558 brute_force_checks(M<=24)=263665 max_checks=1000000 (tied maxima=332915) refused_updates=0 rules: r1=8879808 r2=6398587 r3=810439 r4=5464577 leafA=7844192 leafB=8939533 rebridges=7691158 time=37.0s
+  boundary cases decided: alpha2_on_Lb=1083935 beta1_on_La=973870 rule4_xX_eq_x0=127162 leafA_on_line=248658 leafB_on_line=298567 Max_zero_slope_steps=389500
+  ops by data family: collinear=109556 concave_all_on_hull=95889 concave_pl=111460 convex=96693 generic=137463 near_collinear=111487 plateau=112941 ties=106173 zigzag=118338
+  ops by update family: alt_shear=173036 apply_ramp=138480 const=86343 full=86048 level_hull_edge=85851 pivot_slope1000=85435 ramp_pm1=86234 single=86345 small_affine=86209 tie_max=86019
+G4 BOUNDS GREEN: runs=285 (M up to 1048577) audited updates=94858 rebridges=29491686 Max queries=96825 violations=0 max point evaluations per iteration=4 max tag reads per iteration=2 max build iterations per leaf=3.11 bounds attained on M=2^H (generic data): all time=9.0s
+  H=1 M=2: rebridges 1/1, iterations 1/1 (attained by 142 of 203 updates), visits 3/3, one rebridge 1/1, Max 1/1
+  H=2 M=4: rebridges 3/3, iterations 5/5 (attained by 80 of 299 updates), visits 7/7, one rebridge 3/3, Max 2/2
+  H=3 M=8: rebridges 5/5, iterations 13/13 (attained by 81 of 315 updates), visits 11/11, one rebridge 5/5, Max 3/3
+  H=4 M=16: rebridges 7/7, iterations 25/25 (attained by 90 of 326 updates), visits 15/15, one rebridge 7/7, Max 4/4
+  H=5 M=32: rebridges 9/9, iterations 41/41 (attained by 91 of 335 updates), visits 19/19, one rebridge 9/9, Max 5/5
+  H=6 M=64: rebridges 11/11, iterations 61/61 (attained by 81 of 336 updates), visits 23/23, one rebridge 11/11, Max 6/6
+  H=7 M=128: rebridges 13/13, iterations 85/85 (attained by 81 of 340 updates), visits 27/27, one rebridge 13/13, Max 7/7
+  H=8 M=256: rebridges 15/15, iterations 113/113 (attained by 89 of 340 updates), visits 31/31, one rebridge 15/15, Max 8/8
+  H=9 M=512: rebridges 17/17, iterations 145/145 (attained by 90 of 340 updates), visits 35/35, one rebridge 17/17, Max 9/9
+  H=10 M=1024: rebridges 19/19, iterations 181/181 (attained by 89 of 340 updates), visits 39/39, one rebridge 19/19, Max 10/10
+  H=11 M=2048: rebridges 21/21, iterations 221/221 (attained by 88 of 340 updates), visits 43/43, one rebridge 21/21, Max 11/11
+  H=12 M=4096: rebridges 23/23, iterations 265/265 (attained by 83 of 340 updates), visits 47/47, one rebridge 23/23, Max 12/12
+  H=13 M=8192: rebridges 25/25, iterations 313/313 (attained by 85 of 340 updates), visits 51/51, one rebridge 25/25, Max 13/13
+  H=14 M=16384: rebridges 27/27, iterations 365/365 (attained by 80 of 340 updates), visits 55/55, one rebridge 27/27, Max 14/14
+  H=15 M=32768: rebridges 29/29, iterations 421/421 (attained by 81 of 340 updates), visits 59/59, one rebridge 29/29, Max 15/15
+  H=16 M=65536: rebridges 31/31, iterations 481/481 (attained by 83 of 340 updates), visits 63/63, one rebridge 31/31, Max 16/16
+  H=17 M=131072: rebridges 33/33, iterations 545/545 (attained by 92 of 340 updates), visits 67/67, one rebridge 33/33, Max 17/17
+  H=18 M=262144: rebridges 35/35, iterations 613/613 (attained by 88 of 340 updates), visits 71/71, one rebridge 35/35, Max 18/18
+  H=19 M=524288: rebridges 37/37, iterations 685/685 (attained by 77 of 340 updates), visits 75/75, one rebridge 37/37, Max 19/19
+  H=20 M=1048576: rebridges 39/39, iterations 761/761 (attained by 82 of 340 updates), visits 79/79, one rebridge 39/39, Max 20/20
+G4 STAIRCASE GREEN: 15 paper instances, every counter within its bound, |Q*|, Max calls, M, n1, n2 equal to results/paper/scaling.csv
+  N=1000 inst=0 M=958 H=10 |Q*|=661 Max calls=821 (= paper) updates=1565: rebridges/update max 19/19, iterations/update max 172/181 mean 109.4, one rebridge max 19/19, Max 10/10, build 2.94 iterations/leaf, violations 0, 0.0s
+  N=1000 inst=1 M=953 H=10 |Q*|=666 Max calls=825 (= paper) updates=1570: rebridges/update max 19/19, iterations/update max 173/181 mean 109.4, one rebridge max 18/19, Max 10/10, build 2.94 iterations/leaf, violations 0, 0.0s
+  N=1000 inst=2 M=951 H=10 |Q*|=656 Max calls=827 (= paper) updates=1573: rebridges/update max 19/19, iterations/update max 173/181 mean 109.1, one rebridge max 19/19, Max 10/10, build 2.95 iterations/leaf, violations 0, 0.0s
+  N=10000 inst=0 M=9561 H=14 |Q*|=6651 Max calls=8209 (= paper) updates=15750: rebridges/update max 27/27, iterations/update max 338/365 mean 224.2, one rebridge max 26/27, Max 14/14, build 3.09 iterations/leaf, violations 0, 0.2s
+  N=10000 inst=1 M=9594 H=14 |Q*|=6640 Max calls=8226 (= paper) updates=15820: rebridges/update max 27/27, iterations/update max 339/365 mean 224.5, one rebridge max 27/27, Max 14/14, build 3.09 iterations/leaf, violations 0, 0.2s
+  N=10000 inst=2 M=9606 H=14 |Q*|=6618 Max calls=8261 (= paper) updates=15871: rebridges/update max 27/27, iterations/update max 339/365 mean 223.6, one rebridge max 27/27, Max 14/14, build 3.08 iterations/leaf, violations 0, 0.2s
+  N=100000 inst=0 M=93387 H=17 |Q*|=66319 Max calls=82338 (= paper) updates=158059: rebridges/update max 33/33, iterations/update max 521/545 mean 351.2, one rebridge max 32/33, Max 17/17, build 3.05 iterations/leaf, violations 0, 2.1s
+  N=100000 inst=1 M=93473 H=17 |Q*|=66288 Max calls=82354 (= paper) updates=158302: rebridges/update max 33/33, iterations/update max 524/545 mean 351.7, one rebridge max 32/33, Max 17/17, build 3.05 iterations/leaf, violations 0, 2.5s
+  N=100000 inst=2 M=93453 H=17 |Q*|=66381 Max calls=82263 (= paper) updates=157957: rebridges/update max 33/33, iterations/update max 522/545 mean 351.6, one rebridge max 32/33, Max 17/17, build 3.05 iterations/leaf, violations 0, 2.9s
+  N=300000 inst=0 M=265563 H=19 |Q*|=198907 Max calls=246980 (= paper) updates=474109: rebridges/update max 37/37, iterations/update max 647/685 mean 437.5, one rebridge max 36/37, Max 19/19, build 3.02 iterations/leaf, violations 0, 7.7s
+  N=300000 inst=1 M=265552 H=19 |Q*|=199044 Max calls=246896 (= paper) updates=473967: rebridges/update max 37/37, iterations/update max 648/685 mean 437.6, one rebridge max 36/37, Max 19/19, build 3.03 iterations/leaf, violations 0, 7.9s
+  N=300000 inst=2 M=265595 H=19 |Q*|=198937 Max calls=246987 (= paper) updates=474190: rebridges/update max 37/37, iterations/update max 645/685 mean 437.5, one rebridge max 36/37, Max 19/19, build 3.03 iterations/leaf, violations 0, 8.3s
+  N=1000000 inst=0 M=742906 H=20 |Q*|=663175 Max calls=823089 (= paper) updates=1580614: rebridges/update max 39/39, iterations/update max 733/761 mean 500.6, one rebridge max 38/39, Max 20/20, build 3.06 iterations/leaf, violations 0, 33.6s
+  N=1000000 inst=1 M=742209 H=20 |Q*|=663096 Max calls=823272 (= paper) updates=1580559: rebridges/update max 39/39, iterations/update max 732/761 mean 500.5, one rebridge max 38/39, Max 20/20, build 3.06 iterations/leaf, violations 0, 32.6s
+  N=1000000 inst=2 M=742392 H=20 |Q*|=662982 Max calls=823394 (= paper) updates=1580810: rebridges/update max 39/39, iterations/update max 732/761 mean 500.6, one rebridge max 38/39, Max 20/20, build 3.06 iterations/leaf, violations 0, 32.5s
+HULL AUDIT GREEN

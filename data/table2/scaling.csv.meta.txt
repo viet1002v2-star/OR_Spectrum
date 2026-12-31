@@ -1,0 +1,4 @@
+cpu: Intel(R) Xeon(R) Processor @ 2.10GHz
+compiler: 13.3.0
+hardware_threads: 2
+single-threaded; times are medians over 3 repetitions after 1 warm-up run(s), per instance

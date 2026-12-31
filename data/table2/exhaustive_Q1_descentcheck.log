@@ -1,0 +1,12 @@
+N=1 done, instances so far=21
+N=2 done, instances so far=399
+N=3 done, instances so far=4375
+N=4 done, instances so far=35630
+N=5 done, instances so far=236544
+N=6 done, instances so far=1343188
+N=7 done, instances so far=6721088
+EXHAUSTIVE DONE: instances=6721088 cases=354498144 opt_crosschecks=3654620 one_tail_sweep_crosschecks=3654620 one_tail_descent_crosschecks=3654620 library_mismatches=0
+
+real	5m45.128s
+user	5m40.847s
+sys	0m0.155s
